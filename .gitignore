@@ -1,21 +1,20 @@
-# Binarka z `go build ./cmd/planradar`
+# Binaries from `go build ./cmd/planradar`
 /planradar
 /bin/
 
-# Testy i pokrycie
+# Test binaries and coverage output
 *.test
 *.out
 
-# Sekrety
+# Secrets
 .env
 .env.*
 !.env.example
 
-# System
+# OS files
 .DS_Store
 
-# Prywatne: fiszki i ustawienia Claude Code
+# Local only: flashcards and Claude Code settings
 /anki/
 /.claude/
-
 CLAUDE.local.md
